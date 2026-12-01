@@ -120,19 +120,19 @@
   "devDependencies": {
     "@codemirror/lang-markdown": "^6.5.2",
     "@codemirror/language": "^6.13.1",
-    "@codemirror/lint": "^6.9.7",
+    "@codemirror/lint": "^6.9.8",
     "@codemirror/state": "^6.7.6",
-    "@codemirror/view": "^6.43.15",
+    "@codemirror/view": "^6.44.2",
     "@lezer/highlight": "^1.2.5",
-    "@revolist/revogrid": "^4.29.1",
-    "@sveltejs/adapter-static": "^4.0.0",
-    "@sveltejs/kit": "^3.1.0",
-    "@types/node": "^26.6.6",
+    "@revolist/revogrid": "^4.32.1",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.4.1",
+    "@types/node": "^26.6.11",
     "@types/vscode": "1.90.0",
-    "@vscode/vsce": "^4.1.0",
-    "svelte": "^5.57.3",
-    "svelte-check": "^4.7.7",
+    "@vscode/vsce": "^4.1.1",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.8",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   }
 }
