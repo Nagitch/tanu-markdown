@@ -31,7 +31,7 @@ openformula-kernel = { version = "0.1.0", git = "https://github.com/Nagitch/open
 percent-encoding = "2.3.2"
 pulldown-cmark = "0.13.4"
 rhai = { version = "1.25.1", features = ["no_closure", "no_custom_syntax", "no_module", "no_time", "only_i64"] }
-rusqlite = { version = "0.41.1", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
 same-file = "1.0.6"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.151"
