@@ -31,7 +31,7 @@ openformula-kernel = { version = "0.1.0", git = "https://github.com/Nagitch/open
 percent-encoding = "2.3.2"
 pulldown-cmark = "0.13.4"
 rhai = { version = "1.25.1", features = ["no_closure", "no_custom_syntax", "no_module", "no_time", "only_i64"] }
-rusqlite = { version = "0.43.0", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 same-file = "1.0.6"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.151"
@@ -41,6 +41,6 @@ thiserror = "2.0.19"
 tmd-data = { version = "0.1.0", path = "tmd-data" }
 tmd-formula = { version = "0.1.0", path = "tmd-formula" }
 uuid = { version = "1.24.0", features = ["serde", "v4"] }
-windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem"] }
+windows-sys = { version = "0.101.0", features = ["Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem"] }
 xattr = "1.6.1"
 zip = { version = "9.1.3", default-features = false, features = ["aes-crypto", "deflate", "time"] }
